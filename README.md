@@ -1,16 +1,16 @@
-# Manuel Colan Torres
+[![Manuel Colan Torres. Ingeniería de datos, Google Cloud e IA aplicada. La portada muestra el flujo de Meeting Intelligence del audio a los acuerdos con evidencia.](assets/portada-perfil.jpg)](https://mcolantorres-max.github.io/meeting_intelligence_public/?meeting=demo-1)
 
-**Ingeniería de datos · Google Cloud · IA aplicada**
+# Ingeniería de datos e IA aplicada
 
-Construyo aplicaciones que convierten datos en información que un equipo puede consultar y usar. Me interesa el recorrido completo, desde la captura y el procesamiento hasta la interfaz y el despliegue.
+Diseño y despliego aplicaciones de datos en Google Cloud. Trabajo con Python y SQL para convertir audio, texto y eventos en información que los equipos pueden consultar y verificar.
 
-[LinkedIn](https://www.linkedin.com/in/manuel-colan-torres-0b6504174/)
+**[Probar Meeting Intelligence ↗](https://mcolantorres-max.github.io/meeting_intelligence_public/?meeting=demo-1)** · [LinkedIn](https://www.linkedin.com/in/manuel-colan-torres-0b6504174/)
 
 ## Meeting Intelligence
 
-Desarrollé una aplicación que graba el audio de reuniones en plataformas como Teams y Google Meet. Usa IA para resumirlas, extraer acuerdos y próximos pasos, y vincularlos con fragmentos de la transcripción. El dashboard organiza las reuniones por proyecto y genera actas.
+Después de una reunión, el reto es recuperar qué se acordó y de dónde salió cada decisión. Desarrollé una aplicación que graba solo el audio de reuniones en plataformas como Teams y Google Meet, lo analiza con IA y organiza los resultados por proyecto para consultar evidencias y generar actas.
 
-**[Probar la demo](https://mcolantorres-max.github.io/meeting_intelligence_public/?meeting=demo-1)** · [Abrir el grabador](https://mcolantorres-max.github.io/meeting_intelligence_public/recorder/) · [Ver el código](https://github.com/mcolantorres-max/meeting_intelligence_public) · [Explorar la arquitectura](https://mcolantorres-max.github.io/meeting_intelligence_public/architecture.html)
+[Abrir el grabador](https://mcolantorres-max.github.io/meeting_intelligence_public/recorder/) · [Ver el código](https://github.com/mcolantorres-max/meeting_intelligence_public) · [Explorar la arquitectura](https://mcolantorres-max.github.io/meeting_intelligence_public/architecture.html)
 
 [![Dashboard de Meeting Intelligence con el resumen de una reunión ficticia, la lista de proyectos y el botón para generar un acta](assets/meeting-intelligence.jpg)](https://mcolantorres-max.github.io/meeting_intelligence_public/?meeting=demo-1)
 
