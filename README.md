@@ -1,65 +1,41 @@
-# Manuel Colan Torres
+<h1>
+  <picture>
+    <source media="(max-width: 740px) and (prefers-reduced-motion: no-preference)" srcset="./assets/estacion-movil.svg">
+    <source media="(max-width: 740px)" srcset="./assets/estacion-movil.png">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/estacion.svg">
+    <img src="./assets/estacion.png" width="100%" alt="Manuel Colan Torres. Experto Cloud en Alicorp. Arquitectura de datos en Google Cloud. Estación de trabajo con tres áreas: Datos, Plataforma y Operación. Lima, Perú.">
+  </picture>
+</h1>
 
-**Experto Cloud en Alicorp**
+Soy ingeniero de Sistemas e Informática. En Alicorp trabajo con equipos que necesitan conectar sistemas, procesar datos en Google Cloud y entender cuánto cuesta mantener esos flujos en operación.
 
-Soy ingeniero de Sistemas e Informática. Trabajo con distintas áreas en arquitectura de datos, infraestructura y operación de soluciones en Google Cloud.
+## Acerca de mi trabajo
 
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/mapa-practica.gif" type="image/gif">
-  <img src="./assets/mapa-practica.png" width="960" alt="Mapa de práctica en Google Cloud con las ramas Datos, Plataforma y Operación.">
+  <source media="(max-width: 740px)" srcset="./assets/trabajo-movil.svg">
+  <img src="./assets/trabajo.svg" width="100%" alt="Arquitectura. Diseño de diagramas para comunicar flujos, componentes y decisiones técnicas. Ingeniería de datos. Construcción de flujos ETL/ELT con APIs, SQL Server y Oracle, y creación de librerías compartidas. Modelado de datos. Diseño de modelos que conservan el historial y ofrecen una tabla con el estado vigente. Análisis de datos. Definición de KPIs con negocio, consultas en SQL y visualización en Power BI. FinOps. Trazabilidad del costo de BigQuery por DAG, tarea e iniciativa mediante etiquetas. Observabilidad. Monitoreo de ejecuciones mediante logs y controles de calidad para detectar fallas en los flujos.">
 </picture>
-
-[Proyectos personales](#proyectos-personales) · [LinkedIn](https://www.linkedin.com/in/manuel-colan-torres-0b6504174/)
-
-## Cómo trabajo en Google Cloud
-
-### Datos
-
-Diseño y evaluación de arquitecturas y flujos de procesamiento de datos en GCP.
-
-### Plataforma
-
-Infraestructura cloud y evaluación de la viabilidad técnica de integrar sistemas.
-
-### Operación
-
-FinOps para entender y optimizar costos. DataOps para automatizar la entrega y operación de flujos de datos.
-
-<details>
-<summary>Tecnologías y ejemplos de uso</summary>
-
-Estos ejemplos se pueden consultar en mi proyecto personal Meeting Intelligence.
-
-- **Datos.** Python y SQL para procesar información, Cloud Storage para almacenar archivos y BigQuery para consultar resultados.
-- **Servicios.** Cloud Run, Eventarc y Workflows para procesar eventos y coordinar etapas en Meeting Intelligence.
-- **IA aplicada.** Speech-to-Text y Gemini en Vertex AI para convertir grabaciones en transcripciones y resultados estructurados.
-- **Entrega.** Git y GitHub Actions para control de versiones y pruebas del proyecto público.
-
-</details>
-
-## Formación y certificaciones
-
-- **Associate Cloud Engineer** · Google Cloud.
-- **Máster en Programación Avanzada en Python para Big Data, Hacking y Machine Learning** · EIP International Business School.
-- **Insignias de Google Cloud** en CI/CD y desarrollo de agentes con Agent Development Kit (ADK).
 
 ## Proyectos personales
 
 ### Meeting Intelligence
 
-Aplicación que graba el audio del sistema y el micrófono en pistas separadas. Usa IA para extraer acuerdos y próximos pasos con evidencia de la transcripción. El dashboard organiza reuniones por proyecto y permite generar actas.
+Construí Meeting Intelligence, una app que graba solo el audio de reuniones multiplataforma como Teams y Meet, usa IA para resumirlas y extraer acuerdos y tareas, y las organiza por proyecto para consultar evidencias y generar actas.
 
 **[Probar la demo](https://mcolantorres-max.github.io/meeting_intelligence_public/?meeting=demo-1)** · [Abrir el grabador](https://mcolantorres-max.github.io/meeting_intelligence_public/recorder/) · [Explorar la arquitectura](https://mcolantorres-max.github.io/meeting_intelligence_public/architecture.html) · [Ver el código](https://github.com/mcolantorres-max/meeting_intelligence_public)
 
-[![Dashboard de Meeting Intelligence con la reunión ficticia Priorización del piloto](assets/meeting-intelligence.jpg)](https://mcolantorres-max.github.io/meeting_intelligence_public/?meeting=demo-1)
+<a href="https://mcolantorres-max.github.io/meeting_intelligence_public/?meeting=demo-1">
+  <picture>
+    <source media="(max-width: 740px) and (prefers-reduced-motion: no-preference)" srcset="./assets/meeting-intelligence-movil.svg">
+    <source media="(max-width: 740px)" srcset="./assets/meeting-intelligence-movil.png">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/meeting-intelligence.svg">
+    <img src="./assets/meeting-intelligence.png" width="100%" loading="lazy" alt="Del audio al acta. El grabador captura el micrófono y el audio del sistema en pistas separadas. El dashboard organiza reuniones por proyecto y muestra el análisis con IA: resumen, acuerdos, tareas y evidencias. El acta se genera bajo demanda. Abrir la demo.">
+  </picture>
+</a>
 
-*La demo usa reuniones ficticias. El grabador de prueba conserva las pistas en la pestaña.*
+## Formación y certificaciones
 
-<details>
-<summary>Decisiones técnicas del proyecto</summary>
-
-- **Captura y orquestación.** Eventarc y Workflows coordinan las etapas de procesamiento en Cloud Run Jobs.
-- **Análisis con evidencia.** Speech-to-Text transcribe cada pista y Gemini extrae resultados que apuntan a fragmentos de la transcripción.
-- **Datos y entrega.** BigQuery sirve el historial por proyecto. El repositorio documenta un despliegue reproducible en Google Cloud y mantiene un [historial público de pruebas](https://github.com/mcolantorres-max/meeting_intelligence_public/actions/workflows/tests.yml).
-
-</details>
+- **Associate Cloud Engineer** · Google Cloud.
+- **Máster en Programación Avanzada en Python para Big Data, Hacking y Machine Learning** · EIP International Business School.
+- **Bachiller en Ingeniería de Sistemas e Informática** · Universidad Nacional Mayor de San Marcos.
+- **Insignias de Google Cloud** en CI/CD y desarrollo de agentes con Agent Development Kit (ADK).

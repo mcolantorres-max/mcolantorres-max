@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="426" viewBox="0 0 1120 426" role="img" aria-labelledby="title desc">
+  <title id="title">Manuel Colan Torres · Experto Cloud en Alicorp</title>
+  <desc id="desc">Una estación de trabajo arranca y muestra Datos, Plataforma y Operación. Arquitectura de datos en Google Cloud. Lima, Perú.</desc>
+  <defs>
+    <radialGradient id="ambient" cx="82%" cy="48%" r="72%">
+      <stop stop-color="#304450"/><stop offset=".63" stop-color="#1a2631"/><stop offset="1" stop-color="#141e29"/>
+    </radialGradient>
+    <linearGradient id="desk-top" x2="0" y2="1"><stop stop-color="#597478"/><stop offset="1" stop-color="#293c45"/></linearGradient>
+    <linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#688089"/><stop offset=".55" stop-color="#384b56"/><stop offset="1" stop-color="#21313c"/></linearGradient>
+    <linearGradient id="tube" x2="1" y2="1"><stop stop-color="#172f32"/><stop offset="1" stop-color="#07191e"/></linearGradient>
+    <pattern id="grain" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".6" fill="#d1dfd8" opacity=".16"/><circle cx="6" cy="6" r=".3" fill="#d1dfd8" opacity=".1"/></pattern>
+    <clipPath id="edge"><rect width="1120" height="426" rx="10"/></clipPath>
+    <clipPath id="type"><rect class="type" x="19" y="-19" width="145" height="25"/></clipPath>
+    <clipPath id="counter-window"><rect x="-64" y="-20" width="65" height="25"/></clipPath>
+
+  <g id="desk">
+    <ellipse cx="275" cy="319" rx="275" ry="39" fill="#070c13" opacity=".54"/>
+    <path d="M5 303 428 286 549 323 116 348 4 324Z" fill="#0b1520" stroke="#253848"/>
+    <path d="M13 300 430 282 552 320 113 343Z" fill="url(#desk-top)" stroke="#476071"/>
+    <path d="M117 342v11l435-26v-7" fill="#111c25" stroke="#385062"/>
+    <path d="M244 228h42l9 55-61 2Z" fill="url(#metal)" stroke="#71838b"/>
+    <path d="M231 281h66l37 15-121 4-28-8Z" fill="#687a84"/>
+    <path d="M185 292l28 8 121-4v5l-121 6-28-9Z" fill="#263743"/>
+    <path d="M32 38 46 19 501 19 517 33v204l-12 17H45l-13-14Z" fill="url(#metal)" stroke="#73848c"/>
+    <rect x="42" y="26" width="469" height="214" rx="13" fill="#131b23" stroke="#a6afa8" stroke-width="2"/>
+    <rect x="55" y="39" width="443" height="187" rx="6" fill="url(#tube)"/>
+    <path d="M55 63h443m-146 0v163" fill="none" stroke="#244449"/>
+    <text x="68" y="56" class="mono screen-meta">~/perfil</text>
+    <text x="485" y="56" text-anchor="end" class="mono screen-meta">GOOGLE CLOUD</text>
+    <g transform="translate(70 91)">
+      <text class="mono screen-command">$</text>
+      <text x="19" class="mono screen-command" clip-path="url(#type)">iniciar entorno</text>
+      <rect class="caret" x="19" y="-12" width="7" height="16" fill="#e3ac68" opacity="0"/>
+    </g>
+    <g class="log log-one">
+      <circle cx="76" cy="122" r="4" fill="#8fe3bd"/>
+      <text x="91" y="127" class="mono screen-body">Datos</text>
+      <text x="91" y="144" class="mono screen-detail">Diseñar flujos</text>
+    </g>
+    <g class="log log-two">
+      <circle cx="76" cy="158" r="4" fill="#8fe3bd"/>
+      <text x="91" y="163" class="mono screen-body">Plataforma</text>
+      <text x="91" y="180" class="mono screen-detail">Integrar sistemas</text>
+    </g>
+    <g class="log log-three">
+      <circle cx="76" cy="194" r="4" fill="#e3ac68"/>
+      <text x="91" y="199" class="mono screen-body">Operación</text>
+      <text x="91" y="216" class="mono screen-detail">FinOps y DataOps</text>
+    </g>
+    <g transform="translate(409 95)">
+      <path d="M18 3v96M-44 36H80m-124 30H80" fill="none" stroke="#1f4242" stroke-dasharray="2 5"/>
+      <path d="M18 8v19q0 17-17 17H-15q-15 0-15 15v8m48-40q0 17 17 17h18q14 0 14 15v8m-49-40v65" fill="none" stroke="#47746e" stroke-width="1.8"/>
+      <path d="M18 8v19q0 17-17 17H-15q-15 0-15 15v8m48-40q0 17 17 17h18q14 0 14 15v8m-49-40v65" pathLength="100" fill="none" stroke="#a4ebc6" stroke-width="2.3" stroke-dasharray="100" class="signal"/>
+      <circle cx="18" cy="8" r="5" fill="#a4ebc6"/>
+      <path d="M-35 66h10v10h-10zm97 0h10v10H62z" fill="#112427" stroke="#85c1a8"/>
+      <circle cx="18" cy="93" r="5" fill="#e3ac68" class="log log-three"/>
+    </g>
+    <path d="M73 246h78m-72 3h27m356-4h26" fill="none" stroke="#43545c" stroke-width="2"/>
+    <circle cx="489" cy="246" r="3.1" fill="#8fe3bd" class="log log-three"/>
+    <path d="M187 312q6-14 30-11l21 3m204 2q-22-10-5-22" fill="none" stroke="#78949a" stroke-width="2"/>
+    <g transform="matrix(.94 -.056 .46 .44 129 307)">
+      <rect x="0" y="5" width="267" height="79" rx="8" fill="#111a24" stroke="#172833"/>
+      <rect width="267" height="77" rx="8" fill="#3d4e56" stroke="#859aa0"/>
+      <rect x="17" y="13" width="12" height="9" rx="1.7" fill="#e5cb9b"/><rect x="33" y="13" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="49" y="13" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="65" y="13" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="81" y="13" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="97" y="13" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="113" y="13" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="129" y="13" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="145" y="13" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="161" y="13" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="177" y="13" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="193" y="13" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="209" y="13" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="225" y="13" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="241" y="13" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="17" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="33" y="26" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="49" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="65" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="81" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="97" y="26" width="12" height="9" rx="1.7" fill="#e5cb9b"/><rect x="113" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="129" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="145" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="161" y="26" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="177" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="193" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="209" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="225" y="26" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="241" y="26" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="17" y="39" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="33" y="39" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="49" y="39" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="65" y="39" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="81" y="39" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="97" y="39" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="113" y="39" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="129" y="39" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="145" y="39" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="161" y="39" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="177" y="39" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="193" y="39" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="209" y="39" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="225" y="39" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="17" y="52" width="12" height="9" rx="1.7" fill="#e5cb9b"/><rect x="33" y="52" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="49" y="52" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="65" y="52" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="81" y="52" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="97" y="52" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="113" y="52" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="129" y="52" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="145" y="52" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="161" y="52" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="177" y="52" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="193" y="52" width="12" height="9" rx="1.7" fill="#929aa1"/><rect x="209" y="52" width="12" height="9" rx="1.7" fill="#b0b5b7"/><rect x="225" y="52" width="12" height="9" rx="1.7" fill="#b0b5b7"/><path d="M21 69h34m17 0h99m16 0h49" stroke="#c2c5c1" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(438 300) skewX(-17)">
+      <path d="M3 8C3-3 35-6 39 9v9c-1 8-37 10-37-1Z" fill="#617782" stroke="#a6b2b4"/>
+      <path d="M21 1v8" stroke="#253744" stroke-width="2"/>
+    </g>
+  </g>
+    <style>
+      text {font-family:"Segoe UI",Arial,sans-serif;fill:#f7f4e7}
+      .name {font-weight:750} .name[fill] {fill:#f2cf96} .role {font-weight:600}
+      .specialty,.location {fill:#c1d0d4}
+      .mono {font-family:"Cascadia Mono",Consolas,"Liberation Mono",monospace}
+      .screen-meta {font-size:12px;fill:#9ac0b6} .screen-command {font-size:15px;fill:#f1c393}
+      .screen-body {font-size:14px;fill:#d5eedf} .screen-detail {font-size:11.5px;fill:#a4c4bb}
+
+      .meter-title {font-size:14px;letter-spacing:1px;fill:#c1d0d4}
+      .percent {font-size:19px;fill:#f4c789} .count {transform:translateY(-2800px)}
+      .meter,.type {transform-origin:0 0}
+      @keyframes fill {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      @keyframes write {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      @keyframes cursor {0%{opacity:1;transform:translateX(0)}90%{opacity:1}100%{opacity:0;transform:translateX(143px)}}
+      @keyframes enter {from{opacity:0}to{opacity:1}}
+      @keyframes roll {from{transform:translateY(0)}to{transform:translateY(-2800px)}}
+      @keyframes trace {from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+      @media(prefers-reduced-motion:no-preference) {
+        .meter {animation:fill 2.16s steps(100,end) both}
+        .count {animation:roll 2.16s steps(100,end) both}
+        .type {animation:write .64s steps(15,end) .05s both;transform-origin:19px 0}
+        .caret {animation:cursor .64s steps(15,end) .05s both}
+        .log-one {animation:enter .12s ease-out .78s backwards}
+        .log-two {animation:enter .12s ease-out 1.18s backwards}
+        .log-three {animation:enter .15s ease-out 1.64s backwards}
+        .signal {animation:trace .84s ease-out 1.25s backwards}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1120" height="426" fill="url(#ambient)"/>
+    <rect width="1120" height="426" fill="url(#grain)"/>
+
+  <text x="44" y="49" class="mono location" font-size="17">LIMA, PERÚ</text>
+  <text x="40" y="144" class="name" font-size="91" letter-spacing="-5">Manuel</text>
+  <text x="38" y="237" class="name" font-size="91" letter-spacing="-5" fill="#f2cf96">Colan Torres</text>
+  <text x="45" y="287" class="role" font-size="29">Experto Cloud en Alicorp</text>
+  <text x="45" y="322" class="specialty" font-size="23">Arquitectura de datos en Google Cloud</text>
+  <use href="#desk" xlink:href="#desk" transform="translate(550 37) scale(.97)"/>
+  <path d="M45 350H470" stroke="#43515b"/>
+  <text x="45" y="381" class="mono meter-title">ARRANQUE DEL PERFIL</text>
+  <g transform="translate(470 381)" text-anchor="end" clip-path="url(#counter-window)" aria-hidden="true">
+    <g class="count"><text class="mono percent" y="0">0%</text><text class="mono percent" y="28">1%</text><text class="mono percent" y="56">2%</text><text class="mono percent" y="84">3%</text><text class="mono percent" y="112">4%</text><text class="mono percent" y="140">5%</text><text class="mono percent" y="168">6%</text><text class="mono percent" y="196">7%</text><text class="mono percent" y="224">8%</text><text class="mono percent" y="252">9%</text><text class="mono percent" y="280">10%</text><text class="mono percent" y="308">11%</text><text class="mono percent" y="336">12%</text><text class="mono percent" y="364">13%</text><text class="mono percent" y="392">14%</text><text class="mono percent" y="420">15%</text><text class="mono percent" y="448">16%</text><text class="mono percent" y="476">17%</text><text class="mono percent" y="504">18%</text><text class="mono percent" y="532">19%</text><text class="mono percent" y="560">20%</text><text class="mono percent" y="588">21%</text><text class="mono percent" y="616">22%</text><text class="mono percent" y="644">23%</text><text class="mono percent" y="672">24%</text><text class="mono percent" y="700">25%</text><text class="mono percent" y="728">26%</text><text class="mono percent" y="756">27%</text><text class="mono percent" y="784">28%</text><text class="mono percent" y="812">29%</text><text class="mono percent" y="840">30%</text><text class="mono percent" y="868">31%</text><text class="mono percent" y="896">32%</text><text class="mono percent" y="924">33%</text><text class="mono percent" y="952">34%</text><text class="mono percent" y="980">35%</text><text class="mono percent" y="1008">36%</text><text class="mono percent" y="1036">37%</text><text class="mono percent" y="1064">38%</text><text class="mono percent" y="1092">39%</text><text class="mono percent" y="1120">40%</text><text class="mono percent" y="1148">41%</text><text class="mono percent" y="1176">42%</text><text class="mono percent" y="1204">43%</text><text class="mono percent" y="1232">44%</text><text class="mono percent" y="1260">45%</text><text class="mono percent" y="1288">46%</text><text class="mono percent" y="1316">47%</text><text class="mono percent" y="1344">48%</text><text class="mono percent" y="1372">49%</text><text class="mono percent" y="1400">50%</text><text class="mono percent" y="1428">51%</text><text class="mono percent" y="1456">52%</text><text class="mono percent" y="1484">53%</text><text class="mono percent" y="1512">54%</text><text class="mono percent" y="1540">55%</text><text class="mono percent" y="1568">56%</text><text class="mono percent" y="1596">57%</text><text class="mono percent" y="1624">58%</text><text class="mono percent" y="1652">59%</text><text class="mono percent" y="1680">60%</text><text class="mono percent" y="1708">61%</text><text class="mono percent" y="1736">62%</text><text class="mono percent" y="1764">63%</text><text class="mono percent" y="1792">64%</text><text class="mono percent" y="1820">65%</text><text class="mono percent" y="1848">66%</text><text class="mono percent" y="1876">67%</text><text class="mono percent" y="1904">68%</text><text class="mono percent" y="1932">69%</text><text class="mono percent" y="1960">70%</text><text class="mono percent" y="1988">71%</text><text class="mono percent" y="2016">72%</text><text class="mono percent" y="2044">73%</text><text class="mono percent" y="2072">74%</text><text class="mono percent" y="2100">75%</text><text class="mono percent" y="2128">76%</text><text class="mono percent" y="2156">77%</text><text class="mono percent" y="2184">78%</text><text class="mono percent" y="2212">79%</text><text class="mono percent" y="2240">80%</text><text class="mono percent" y="2268">81%</text><text class="mono percent" y="2296">82%</text><text class="mono percent" y="2324">83%</text><text class="mono percent" y="2352">84%</text><text class="mono percent" y="2380">85%</text><text class="mono percent" y="2408">86%</text><text class="mono percent" y="2436">87%</text><text class="mono percent" y="2464">88%</text><text class="mono percent" y="2492">89%</text><text class="mono percent" y="2520">90%</text><text class="mono percent" y="2548">91%</text><text class="mono percent" y="2576">92%</text><text class="mono percent" y="2604">93%</text><text class="mono percent" y="2632">94%</text><text class="mono percent" y="2660">95%</text><text class="mono percent" y="2688">96%</text><text class="mono percent" y="2716">97%</text><text class="mono percent" y="2744">98%</text><text class="mono percent" y="2772">99%</text><text class="mono percent" y="2800">100%</text></g>
+  </g>
+  <g transform="translate(45 395)">
+    <rect width="425" height="5" rx="2" fill="#31434c"/>
+    <rect class="meter" width="425" height="5" rx="2" fill="#96e1bc"/>
+  </g>
+  </g>
+</svg>
