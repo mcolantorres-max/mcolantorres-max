@@ -9,7 +9,7 @@ Soy ingeniero de Sistemas e Informática. Trabajo con distintas áreas en arquit
   <img src="./assets/mapa-practica.png" width="960" alt="Mapa de práctica en Google Cloud con las ramas Datos, Plataforma y Operación.">
 </picture>
 
-[Datos](#datos) · [Plataforma](#plataforma) · [Operación](#operación) · [Formación](#formación-y-certificaciones) · [Proyectos personales](#proyectos-personales) · [LinkedIn](https://www.linkedin.com/in/manuel-colan-torres-0b6504174/)
+[Proyectos personales](#proyectos-personales) · [LinkedIn](https://www.linkedin.com/in/manuel-colan-torres-0b6504174/)
 
 ## Cómo trabajo en Google Cloud
 
